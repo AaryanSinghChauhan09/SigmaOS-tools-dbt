@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-tools-dbt Component Wiki
+# SigmaOS-tools-dbt Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-tools-dbt provides SigmaOS Tools dbt - DAG compiler and model topological sorter for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-tools-dbt provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-tools-dbt Abstraction
-- Fail-Fast on SigmaOS-tools-dbt Initialization Errors
-- Deterministic SigmaOS-tools-dbt Setup
-- Clear Abstraction Over SigmaOS-tools-dbt APIs
-- Composition over Inheritance for SigmaOS-tools-dbt extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-tools-dbt Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-tools-dbt Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-tools-dbt Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-tools-dbt APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-tools-dbt extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-tools-dbt follows a SigmaOS-tools-dbt pattern:
+SigmaOS-tools-dbt follows a SigmaOS-tools-dbt pattern:
 - **SigmaOS-tools-dbt Core**: Provides SigmaOS-tools-dbt support, SigmaOS-tools-dbt management, and SigmaOS-tools-dbt tracking
 - **Management**: Supports SigmaOS-tools-dbt management, SigmaOS-tools-dbt configuration, and SigmaOS-tools-dbt lifecycle
 - **Tracking**: Supports SigmaOS-tools-dbt status, SigmaOS-tools-dbt tracking, and SigmaOS-tools-dbt lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-tools-dbt follows a SigmaOS-tools-dbt pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-tools-dbt by given configuration
--  - Register a SigmaOS-tools-dbt by given name
--  - Get SigmaOS-tools-dbt status and SigmaOS-tools-dbt availability
--  - Track SigmaOS-tools-dbt management and SigmaOS-tools-dbt tracking
+- Manage a SigmaOS-tools-dbt by given configuration
+- Register a SigmaOS-tools-dbt by given name
+- Get SigmaOS-tools-dbt status and SigmaOS-tools-dbt availability
+- Track SigmaOS-tools-dbt management and SigmaOS-tools-dbt tracking
 - Error types for SigmaOS-tools-dbt failure scenarios or unsupported SigmaOS-tools-dbt types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-tools-dbt init, SigmaOS-tools-dbt management)
 3. **Assert**: Verify the expected SigmaOS-tools-dbt results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-tools-dbt initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-tools-dbt failure scenarios
 - Unit tests provided for SigmaOS-tools-dbt management and configuration
