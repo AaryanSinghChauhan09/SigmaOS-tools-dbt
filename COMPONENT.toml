@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-dbt"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS Tools dbt - DAG compiler and model topological sorter"
 upstream = []
