@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-dbt-maintenance
-description: Maintain SigmaOS-tools-dbt (system): SigmaOS Tools dbt - DAG compiler and model topological sorter
+description: "Maintain SigmaOS-tools-dbt (system): SigmaOS Tools dbt - DAG compiler and model topological sorter"
 ---
 
 # SigmaOS-tools-dbt Maintenance & Parity Skill
