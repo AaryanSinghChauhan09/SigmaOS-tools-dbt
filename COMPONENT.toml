@@ -7,7 +7,7 @@ description = "SigmaOS Tools dbt - DAG compiler and model topological sorter"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-dbt"]
 depends_on = []
 
 [maturity]
