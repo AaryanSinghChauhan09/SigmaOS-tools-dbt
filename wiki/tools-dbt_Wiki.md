@@ -4,7 +4,7 @@ SigmaOS Tools dbt - DAG compiler and model topological sorter
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-dbt`
 - **Maturity:** Implemented
 - **Language:** rust
 
