@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Tools dbt - DAG compiler and model topological sorter
+- **Description:** DAG compiler and model topological sorter
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-dbt` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

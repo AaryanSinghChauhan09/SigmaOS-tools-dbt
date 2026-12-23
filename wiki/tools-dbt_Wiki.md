@@ -1,6 +1,6 @@
 # SigmaOS-tools-dbt Component Wiki
 
-SigmaOS Tools dbt - DAG compiler and model topological sorter
+DAG compiler and model topological sorter
 
 ## Component contract
 

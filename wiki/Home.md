@@ -1,10 +1,10 @@
 # SigmaOS-tools-dbt
 
-SigmaOS Tools dbt - DAG compiler and model topological sorter
+DAG compiler and model topological sorter
 
 ## Overview
 
-`SigmaOS-tools-dbt` — SigmaOS Tools dbt - DAG compiler and model topological sorter. It follows the fleet-wide
+`SigmaOS-tools-dbt` — DAG compiler and model topological sorter. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

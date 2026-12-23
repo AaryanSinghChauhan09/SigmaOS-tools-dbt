@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tools-dbt` code, tests, manifests, or
 |-------|-------|
 | **Name** | `SigmaOS-tools-dbt` |
 | **Kebab** | `tools-dbt` |
-| **Description** | SigmaOS Tools dbt - DAG compiler and model topological sorter |
+| **Description** | DAG compiler and model topological sorter |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

@@ -1,6 +1,6 @@
 # SigmaOS-tools-dbt
 
-- **Description:** SigmaOS Tools dbt - DAG compiler and model topological sorter
+- **Description:** DAG compiler and model topological sorter
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~236 non-empty LOC
 - **Tests:** `tests/` present

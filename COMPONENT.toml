@@ -3,7 +3,7 @@ name = "SigmaOS-tools-dbt"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS Tools dbt - DAG compiler and model topological sorter"
+description = "DAG compiler and model topological sorter"
 license = "GPL-3.0-or-later"
 upstream = []
 
