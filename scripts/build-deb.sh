@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: DAG compiler and model topological sorter
- DAG compiler and model topological sorter
+ SigmaOS component: DAG compiler and model topological sorter
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
