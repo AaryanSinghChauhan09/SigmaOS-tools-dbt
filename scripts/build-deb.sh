@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-tools-dbt"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-tools-dbt" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_tools_dbt" \
         "${STAGE}/usr/bin/sigmaos-tools-dbt"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-tools-dbt/copyright"
