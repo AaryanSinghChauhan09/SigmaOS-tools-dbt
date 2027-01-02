@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-tools-dbt — dbt model DAG compiler CLI.
 //!
 //! Commands:
